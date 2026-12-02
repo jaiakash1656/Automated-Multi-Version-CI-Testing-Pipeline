@@ -70,3 +70,14 @@ test (py3.12)	Run tests with Pytest	2026-12-02T06:47:48.0223904Z ##[error]Proces
 ```
 
 PR #2 (`mergeStateStatus: BLOCKED`) remains open and unmerged because `CI Gate` and all matrix jobs failed.
+
+### Screenshots
+
+#### Passing Multi-Version Matrix & CI Gate (`main`)
+![Passing CI Matrix and CI Gate](docs/screenshots/ci-passing-matrix.png)
+
+#### Failing Run Exiting with Code 1 (`demo/failing-test`)
+![Failing CI Run](docs/screenshots/ci-failing-run.png)
+
+#### Open Blocked Pull Request (#2)
+![Blocked Pull Request #2](docs/screenshots/pr-blocked.png)
