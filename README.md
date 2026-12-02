@@ -34,4 +34,39 @@ pytest -v --cov=app --cov-report=term-missing
 
 ## Execution Logs
 
-_Execution logs and PR-blocking evidence will be embedded here after CI verification._
+Real logs from GitHub Actions runs are archived in `docs/logs/`:
+
+- [Passing Run Log](docs/logs/pass-run.txt) (`46826936753`)
+- [Cached Re-Run Log](docs/logs/cache-run.txt) (`46826936753`)
+- [Failing Run Log](docs/logs/fail-run.txt) (`46827424815`)
+- [PR Blocked Evidence](docs/logs/pr-blocked.txt) — [Open Failing PR #2](https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline/pull/2)
+
+### Passing Run Excerpt (Python 3.10, 3.11, 3.12 + CI Gate)
+
+```text
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586933Z ============================== 7 passed in 0.06s ===============================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240658Z ============================== 7 passed in 0.05s ===============================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388471Z ============================== 7 passed in 0.04s ===============================
+✓ test (py3.12) in 9s
+✓ test (py3.11) in 19s
+✓ test (py3.10) in 13s
+✓ CI Gate in 3s
+```
+
+### Cache-Hit Excerpt
+
+```text
+test (py3.12)	Set up Python 3.12	2026-12-02T06:45:10.6713800Z Cache restored successfully
+test (py3.11)	Set up Python 3.11	2026-12-02T06:45:21.6204314Z Cache restored successfully
+test (py3.10)	Set up Python 3.10	2026-12-02T06:45:15.4582195Z Cache restored successfully
+```
+
+### Failing Run & PR-Blocked Excerpt
+
+```text
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9947753Z FAILED tests/test_calculator.py::test_add - assert 5 == 6
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9948583Z ========================= 1 failed, 6 passed in 0.05s ==========================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:48.0223904Z ##[error]Process completed with exit code 1.
+```
+
+PR #2 (`mergeStateStatus: BLOCKED`) remains open and unmerged because `CI Gate` and all matrix jobs failed.
