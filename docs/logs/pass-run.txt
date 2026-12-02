@@ -1,0 +1,905 @@
+test (py3.12)	Set up job	﻿2026-12-02T06:43:57.7188444Z Current runner version: '2.338.2'
+test (py3.12)	Set up job	2026-12-02T06:43:57.7214470Z ##[group]Runner Image Provisioner
+test (py3.12)	Set up job	2026-12-02T06:43:57.7215467Z Hosted Compute Agent
+test (py3.12)	Set up job	2026-12-02T06:43:57.7216181Z Version: 20261111.635
+test (py3.12)	Set up job	2026-12-02T06:43:57.7216892Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.12)	Set up job	2026-12-02T06:43:57.7217752Z Build Date: 2026-11-11T01:49:01Z
+test (py3.12)	Set up job	2026-12-02T06:43:57.7218551Z Worker ID: {2e7d8ef0-414c-4e7c-ad06-0dd28c6fed3e}
+test (py3.12)	Set up job	2026-12-02T06:43:57.7219306Z Region: eastus2
+test (py3.12)	Set up job	2026-12-02T06:43:57.7219933Z Cloud: Azure
+test (py3.12)	Set up job	2026-12-02T06:43:57.7220499Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-02T06:43:57.7221956Z ##[group]Operating System
+test (py3.12)	Set up job	2026-12-02T06:43:57.7222740Z Ubuntu
+test (py3.12)	Set up job	2026-12-02T06:43:57.7223682Z 26.04.1
+test (py3.12)	Set up job	2026-12-02T06:43:57.7224305Z LTS
+test (py3.12)	Set up job	2026-12-02T06:43:57.7224878Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-02T06:43:57.7225481Z ##[group]Runner Image
+test (py3.12)	Set up job	2026-12-02T06:43:57.7226217Z Image: ubuntu-26.04
+test (py3.12)	Set up job	2026-12-02T06:43:57.7226820Z Version: 20261122.9.1
+test (py3.12)	Set up job	2026-12-02T06:43:57.7227959Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.12)	Set up job	2026-12-02T06:43:57.7229877Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+test (py3.12)	Set up job	2026-12-02T06:43:57.7231002Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-02T06:43:57.7232146Z ##[group]GITHUB_TOKEN Permissions
+test (py3.12)	Set up job	2026-12-02T06:43:57.7234699Z Contents: read
+test (py3.12)	Set up job	2026-12-02T06:43:57.7235374Z Metadata: read
+test (py3.12)	Set up job	2026-12-02T06:43:57.7236068Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-02T06:43:57.7238207Z Secret source: Actions
+test (py3.12)	Set up job	2026-12-02T06:43:57.7239347Z Cache mode: write
+test (py3.12)	Set up job	2026-12-02T06:43:57.7240502Z Prepare workflow directory
+test (py3.12)	Set up job	2026-12-02T06:43:57.7574360Z Prepare all required actions
+test (py3.12)	Set up job	2026-12-02T06:43:57.7644595Z Getting action download info
+test (py3.12)	Set up job	2026-12-02T06:43:58.0389775Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.12)	Set up job	2026-12-02T06:43:58.1497556Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.12)	Set up job	2026-12-02T06:43:58.3316650Z Complete job name: test (py3.12)
+test (py3.12)	Checkout repository	﻿2026-12-02T06:43:58.4147039Z ##[group]Run actions/checkout@v4
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4148032Z with:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4148705Z   repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4152822Z   token: ***
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4153461Z   ssh-strict: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4153941Z   ssh-user: git
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4154430Z   persist-credentials: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4154977Z   clean: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4155471Z   sparse-checkout-cone-mode: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4156034Z   fetch-depth: 1
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4156517Z   fetch-tags: false
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4156994Z   show-progress: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4157479Z   lfs: false
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4157931Z   submodules: false
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4158425Z   set-safe-directory: true
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4158979Z   allow-unsafe-pr-checkout: false
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.4159781Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6788260Z Syncing repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6790701Z ##[group]Getting Git version info
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6793415Z Working directory is '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6795163Z [command]/usr/bin/git version
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6844050Z git version 2.56.1
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6856395Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6874047Z Temporarily overriding HOME='/home/runner/work/_temp/dcaafe9a-1a2f-486c-9132-8b2cc9b5e824' before making global git config changes
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6877622Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6883728Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6965831Z Deleting the contents of '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6968484Z ##[group]Initializing the repository
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.6975704Z [command]/usr/bin/git init /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7082687Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7085029Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7086183Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7087239Z hint: call:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7087718Z hint:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7088314Z hint: 	git config --global init.defaultBranch <name>
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7089133Z hint:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7089837Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7090914Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7091896Z hint:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7092402Z hint: 	git branch -m <name>
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7093629Z hint:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7095126Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7098429Z Initialized empty Git repository in /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline/.git/
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7109353Z [command]/usr/bin/git remote add origin https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7170407Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7172300Z ##[group]Disabling automatic garbage collection
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7175340Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7267368Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7269806Z ##[group]Setting up auth
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7272005Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7325676Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7932615Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.7977236Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8288718Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8329159Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8605680Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8645670Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8654830Z ##[group]Fetching the repository
+test (py3.12)	Checkout repository	2026-12-02T06:43:58.8656647Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +044eb9f53124768c7275540b99f5286817f7adc0:refs/remotes/origin/main
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0548262Z From https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0549727Z  * [new ref]         044eb9f53124768c7275540b99f5286817f7adc0 -> origin/main
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0554221Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0555919Z ##[group]Determining the checkout info
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0557960Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0564478Z [command]/usr/bin/git sparse-checkout disable
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0618704Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0660219Z ##[group]Checking out the ref
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0661901Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0763168Z Switched to a new branch 'main'
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0771921Z branch 'main' set up to track 'origin/main'.
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0778789Z ##[endgroup]
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0829895Z [command]/usr/bin/git log -1 --format=%H
+test (py3.12)	Checkout repository	2026-12-02T06:43:59.0856771Z 044eb9f53124768c7275540b99f5286817f7adc0
+test (py3.12)	Set up Python 3.12	﻿2026-12-02T06:43:59.1225205Z ##[group]Run actions/setup-python@v5
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1226185Z with:
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1226799Z   python-version: 3.12
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1227538Z   cache: pip
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1228303Z   cache-dependency-path: requirements-dev.txt
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1229400Z   check-latest: false
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1239734Z   token: ***
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1240414Z   update-environment: true
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1241248Z   allow-prereleases: false
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1242049Z   freethreaded: false
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.1242762Z ##[endgroup]
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.2611779Z ##[group]Installed versions
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.2737229Z (node:2423) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.2740287Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.2741778Z Successfully set up CPython (3.12.16)
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.2743521Z ##[endgroup]
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.3206902Z [command]/opt/hostedtoolcache/Python/3.12.16/x64/bin/pip cache dir
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.6091409Z /home/runner/.cache/pip
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.7185404Z Cache hit for: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.7297629Z (node:2423) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.8549158Z Received 4995991 of 4995991 (100.0%), 54.8 MBs/sec
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.8551314Z Cache Size: ~5 MB (4995991 B)
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.8579766Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ef4ee6df-e568-4ad1-8f83-9bdd5de89763/cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --use-compress-program unzstd
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.8793607Z Cache restored successfully
+test (py3.12)	Set up Python 3.12	2026-12-02T06:43:59.8803147Z Cache restored from key: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-5c249095d1fe0a7599b74ac72fa7a17e73789c8cc7153eaaf44cc0510135daa1
+test (py3.12)	Install dependencies	﻿2026-12-02T06:43:59.9035262Z ##[group]Run python -m pip install --upgrade pip
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9037129Z [36;1mpython -m pip install --upgrade pip[0m
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9038816Z [36;1mpip install -r requirements-dev.txt[0m
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9081292Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9082610Z env:
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9084261Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9086420Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9088617Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9090572Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9092519Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9094814Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Install dependencies	2026-12-02T06:43:59.9096553Z ##[endgroup]
+test (py3.12)	Install dependencies	2026-12-02T06:44:00.4842674Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.0072668Z Collecting pytest==8.3.3 (from -r requirements-dev.txt (line 1))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.0594060Z   Downloading pytest-8.3.3-py3-none-any.whl.metadata (7.5 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.0793416Z Collecting pytest-cov==5.0.0 (from -r requirements-dev.txt (line 2))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.0925073Z   Downloading pytest_cov-5.0.0-py3-none-any.whl.metadata (27 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.1176501Z Collecting flake8==7.1.1 (from -r requirements-dev.txt (line 3))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.1306110Z   Downloading flake8-7.1.1-py2.py3-none-any.whl.metadata (3.8 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.1828689Z Collecting black==24.10.0 (from -r requirements-dev.txt (line 4))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.1958213Z   Downloading black-24.10.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2278097Z Collecting iniconfig (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2289267Z   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2461697Z Collecting packaging (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2472819Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2604714Z Collecting pluggy<2,>=1.5 (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.2615814Z   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7051668Z Collecting coverage>=5.2.1 (from coverage[toml]>=5.2.1->pytest-cov==5.0.0->-r requirements-dev.txt (line 2))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7185814Z   Downloading coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7349600Z Collecting mccabe<0.8.0,>=0.7.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7361710Z   Using cached mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7493229Z Collecting pycodestyle<2.13.0,>=2.12.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7622328Z   Downloading pycodestyle-2.12.1-py2.py3-none-any.whl.metadata (4.5 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7780317Z Collecting pyflakes<3.3.0,>=3.2.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.7911723Z   Downloading pyflakes-3.2.0-py2.py3-none-any.whl.metadata (3.5 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8099359Z Collecting click>=8.0.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8110621Z   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8229508Z Collecting mypy-extensions>=0.4.3 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8241858Z   Using cached mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8383877Z Collecting pathspec>=0.9.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8396256Z   Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8629108Z Collecting platformdirs>=2 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8640610Z   Using cached platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.8820931Z Downloading pytest-8.3.3-py3-none-any.whl (342 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9136535Z Downloading pytest_cov-5.0.0-py3-none-any.whl (21 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9284672Z Downloading flake8-7.1.1-py2.py3-none-any.whl (57 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9454750Z Downloading black-24.10.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl (1.8 MB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9799843Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 53.2 MB/s  0:00:00
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9812078Z Using cached mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9823830Z Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:01.9957206Z Downloading pycodestyle-2.12.1-py2.py3-none-any.whl (31 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0105825Z Downloading pyflakes-3.2.0-py2.py3-none-any.whl (62 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0136950Z Using cached click-8.5.1-py3-none-any.whl (126 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0272458Z Downloading coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (266 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0309928Z Using cached mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0320858Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0332031Z Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0348597Z Using cached platformdirs-4.14.9-py3-none-any.whl (94 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.0360765Z Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.1188306Z Installing collected packages: pyflakes, pycodestyle, pluggy, platformdirs, pathspec, packaging, mypy-extensions, mccabe, iniconfig, coverage, click, pytest, flake8, black, pytest-cov
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.9832037Z 
+test (py3.12)	Install dependencies	2026-12-02T06:44:02.9852141Z Successfully installed black-24.10.0 click-8.5.1 coverage-7.18.0 flake8-7.1.1 iniconfig-2.3.1 mccabe-0.7.0 mypy-extensions-1.2.0 packaging-26.4 pathspec-1.1.1 platformdirs-4.14.9 pluggy-1.7.0 pycodestyle-2.12.1 pyflakes-3.2.0 pytest-8.3.3 pytest-cov-5.0.0
+test (py3.12)	Check formatting with Black	﻿2026-12-02T06:44:03.0497114Z ##[group]Run black --check --diff .
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0497479Z [36;1mblack --check --diff .[0m
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0532139Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0532404Z env:
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0532685Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0533400Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0533853Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0534239Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0534624Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0535014Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.0535369Z ##[endgroup]
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.4401218Z All done! ✨ 🍰 ✨
+test (py3.12)	Check formatting with Black	2026-12-02T06:44:03.4401878Z 3 files would be left unchanged.
+test (py3.12)	Lint with Flake8	﻿2026-12-02T06:44:03.4669476Z ##[group]Run flake8 .
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4669772Z [36;1mflake8 .[0m
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4703062Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4703398Z env:
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4703680Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4704133Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4704581Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4704990Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4705378Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4705773Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Lint with Flake8	2026-12-02T06:44:03.4706106Z ##[endgroup]
+test (py3.12)	Run tests with Pytest	﻿2026-12-02T06:44:03.7583463Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7583994Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7617468Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7617737Z env:
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7618021Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7618482Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7618922Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7619317Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7619704Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7620090Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:03.7620420Z ##[endgroup]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1059407Z ============================= test session starts ==============================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1060613Z platform linux -- Python 3.12.16, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1061505Z cachedir: .pytest_cache
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1062336Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1063463Z configfile: setup.cfg
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1063740Z testpaths: tests
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1064019Z plugins: cov-5.0.0, platformdirs-4.14.9
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1328314Z collecting ... collected 7 items
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1328729Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1350236Z tests/test_calculator.py::test_add PASSED                                [ 14%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1361369Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1384669Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1398379Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1410322Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1422188Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1582816Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1583702Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1584113Z ---------- coverage: platform linux, python 3.12.16-final-0 ----------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1584692Z Name                Stmts   Miss  Cover   Missing
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1585095Z -------------------------------------------------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1585469Z app/__init__.py         0      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1585820Z app/calculator.py      13      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586171Z -------------------------------------------------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586526Z TOTAL                  13      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586737Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586744Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:44:04.1586933Z ============================== 7 passed in 0.06s ===============================
+test (py3.12)	Post Set up Python 3.12	﻿2026-12-02T06:44:04.1961462Z Post job cleanup.
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.3203783Z (node:2541) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.3205122Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.3428208Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --files-from manifest.txt --use-compress-program zstdmt
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.5107421Z (node:2541) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.8436027Z Sent 8613112 of 8613112 (100.0%), 24.0 MBs/sec
+test (py3.12)	Post Set up Python 3.12	2026-12-02T06:44:04.9542561Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.12)	Post Checkout repository	﻿2026-12-02T06:44:04.9717473Z Post job cleanup.
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0572579Z [command]/usr/bin/git version
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0617986Z git version 2.56.1
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0661459Z Temporarily overriding HOME='/home/runner/work/_temp/528d4d74-ff8f-47f4-9314-0ba3d5b9a457' before making global git config changes
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0663302Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0667747Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0714422Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.0752632Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1087643Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1124817Z http.https://github.com/.extraheader
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1137118Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1175805Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1503881Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.12)	Post Checkout repository	2026-12-02T06:44:05.1543714Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.12)	Complete job	﻿2026-12-02T06:44:05.2012129Z Cleaning up orphan processes
+test (py3.12)	Complete job	2026-12-02T06:44:05.2402048Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (py3.11)	Set up job	﻿2026-12-02T06:43:58.3984892Z Current runner version: '2.338.2'
+test (py3.11)	Set up job	2026-12-02T06:43:58.4011748Z ##[group]Runner Image Provisioner
+test (py3.11)	Set up job	2026-12-02T06:43:58.4012734Z Hosted Compute Agent
+test (py3.11)	Set up job	2026-12-02T06:43:58.4013612Z Version: 20261111.635
+test (py3.11)	Set up job	2026-12-02T06:43:58.4014291Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.11)	Set up job	2026-12-02T06:43:58.4015489Z Build Date: 2026-11-11T01:49:01Z
+test (py3.11)	Set up job	2026-12-02T06:43:58.4016240Z Worker ID: {e8874a84-06df-4feb-99df-c0723bb75f2b}
+test (py3.11)	Set up job	2026-12-02T06:43:58.4017026Z Region: westcentralus
+test (py3.11)	Set up job	2026-12-02T06:43:58.4017749Z Cloud: Azure
+test (py3.11)	Set up job	2026-12-02T06:43:58.4018325Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-02T06:43:58.4020143Z ##[group]Operating System
+test (py3.11)	Set up job	2026-12-02T06:43:58.4020832Z Ubuntu
+test (py3.11)	Set up job	2026-12-02T06:43:58.4021393Z 26.04.1
+test (py3.11)	Set up job	2026-12-02T06:43:58.4022025Z LTS
+test (py3.11)	Set up job	2026-12-02T06:43:58.4022618Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-02T06:43:58.4023191Z ##[group]Runner Image
+test (py3.11)	Set up job	2026-12-02T06:43:58.4023936Z Image: ubuntu-26.04
+test (py3.11)	Set up job	2026-12-02T06:43:58.4024825Z Version: 20261122.9.1
+test (py3.11)	Set up job	2026-12-02T06:43:58.4026003Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.11)	Set up job	2026-12-02T06:43:58.4027680Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+test (py3.11)	Set up job	2026-12-02T06:43:58.4028893Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-02T06:43:58.4030034Z ##[group]GITHUB_TOKEN Permissions
+test (py3.11)	Set up job	2026-12-02T06:43:58.4032083Z Contents: read
+test (py3.11)	Set up job	2026-12-02T06:43:58.4032727Z Metadata: read
+test (py3.11)	Set up job	2026-12-02T06:43:58.4033415Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-02T06:43:58.4035909Z Secret source: Actions
+test (py3.11)	Set up job	2026-12-02T06:43:58.4037066Z Cache mode: write
+test (py3.11)	Set up job	2026-12-02T06:43:58.4037787Z Prepare workflow directory
+test (py3.11)	Set up job	2026-12-02T06:43:58.4425351Z Prepare all required actions
+test (py3.11)	Set up job	2026-12-02T06:43:58.4493679Z Getting action download info
+test (py3.11)	Set up job	2026-12-02T06:43:58.8068332Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.11)	Set up job	2026-12-02T06:43:59.1949567Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.11)	Set up job	2026-12-02T06:43:59.4579240Z Complete job name: test (py3.11)
+test (py3.11)	Checkout repository	﻿2026-12-02T06:43:59.5399633Z ##[group]Run actions/checkout@v4
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5401177Z with:
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5402266Z   repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5411209Z   token: ***
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5412128Z   ssh-strict: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5412974Z   ssh-user: git
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5413811Z   persist-credentials: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5414941Z   clean: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5415859Z   sparse-checkout-cone-mode: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5416814Z   fetch-depth: 1
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5417612Z   fetch-tags: false
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5418441Z   show-progress: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5419253Z   lfs: false
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5419984Z   submodules: false
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5420598Z   set-safe-directory: true
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5421178Z   allow-unsafe-pr-checkout: false
+test (py3.11)	Checkout repository	2026-12-02T06:43:59.5422174Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8318749Z Syncing repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8320931Z ##[group]Getting Git version info
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8321845Z Working directory is '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8322851Z [command]/usr/bin/git version
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8437763Z git version 2.56.1
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8457355Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8470803Z Temporarily overriding HOME='/home/runner/work/_temp/3c52b396-c494-459d-af58-71dce204cb0e' before making global git config changes
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8471851Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8476816Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8850968Z Deleting the contents of '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8853918Z ##[group]Initializing the repository
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.8860641Z [command]/usr/bin/git init /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9306362Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9307512Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9308875Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9309701Z hint: call:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9310063Z hint:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9310596Z hint: 	git config --global init.defaultBranch <name>
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9311157Z hint:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9311695Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9312570Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9313452Z hint:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9313991Z hint: 	git branch -m <name>
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9314822Z hint:
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9315717Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9447787Z Initialized empty Git repository in /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline/.git/
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9461476Z [command]/usr/bin/git remote add origin https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9812471Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9813308Z ##[group]Disabling automatic garbage collection
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9817243Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9852498Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9853220Z ##[group]Setting up auth
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9860294Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.11)	Checkout repository	2026-12-02T06:44:01.9895257Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2080784Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2116462Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2410315Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2447438Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2740155Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2781494Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2782159Z ##[group]Fetching the repository
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.2792699Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +044eb9f53124768c7275540b99f5286817f7adc0:refs/remotes/origin/main
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7905320Z From https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7906413Z  * [new ref]         044eb9f53124768c7275540b99f5286817f7adc0 -> origin/main
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7910337Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7911112Z ##[group]Determining the checkout info
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7914157Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.7920274Z [command]/usr/bin/git sparse-checkout disable
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8145861Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8170856Z ##[group]Checking out the ref
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8185376Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8284885Z Switched to a new branch 'main'
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8335736Z branch 'main' set up to track 'origin/main'.
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8342345Z ##[endgroup]
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8387431Z [command]/usr/bin/git log -1 --format=%H
+test (py3.11)	Checkout repository	2026-12-02T06:44:02.8413084Z 044eb9f53124768c7275540b99f5286817f7adc0
+test (py3.11)	Set up Python 3.11	﻿2026-12-02T06:44:02.8740860Z ##[group]Run actions/setup-python@v5
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8741181Z with:
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8741407Z   python-version: 3.11
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8741649Z   cache: pip
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8741902Z   cache-dependency-path: requirements-dev.txt
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8742216Z   check-latest: false
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8744815Z   token: ***
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8745059Z   update-environment: true
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8745324Z   allow-prereleases: false
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8745567Z   freethreaded: false
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:02.8745801Z ##[endgroup]
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.0311808Z ##[group]Installed versions
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.1566550Z (node:2728) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.1567468Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.1568042Z Successfully set up CPython (3.11.18)
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.1568835Z ##[endgroup]
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:03.2103874Z [command]/opt/hostedtoolcache/Python/3.11.18/x64/bin/pip cache dir
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:04.8025907Z /home/runner/.cache/pip
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.0853646Z Cache hit for: setup-python-Linux-x64-26.04-Ubuntu-python-3.11.18-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.1027944Z (node:2728) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.7515360Z Received 4942104 of 4942104 (100.0%), 10.2 MBs/sec
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.7515886Z Cache Size: ~5 MB (4942104 B)
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.7541116Z [command]/usr/bin/tar -xf /home/runner/work/_temp/28c9ffd0-5875-4322-b712-5f8b107da488/cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --use-compress-program unzstd
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.7769147Z Cache restored successfully
+test (py3.11)	Set up Python 3.11	2026-12-02T06:44:05.7776168Z Cache restored from key: setup-python-Linux-x64-26.04-Ubuntu-python-3.11.18-pip-5c249095d1fe0a7599b74ac72fa7a17e73789c8cc7153eaaf44cc0510135daa1
+test (py3.11)	Install dependencies	﻿2026-12-02T06:44:05.7955416Z ##[group]Run python -m pip install --upgrade pip
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.7956025Z [36;1mpython -m pip install --upgrade pip[0m
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.7956398Z [36;1mpip install -r requirements-dev.txt[0m
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8000780Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8001082Z env:
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8001381Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8001853Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8002307Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8002710Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8003114Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8003515Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Install dependencies	2026-12-02T06:44:05.8003881Z ##[endgroup]
+test (py3.11)	Install dependencies	2026-12-02T06:44:07.4606638Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (26.3)
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.7743179Z Collecting pytest==8.3.3 (from -r requirements-dev.txt (line 1))
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.8471359Z   Downloading pytest-8.3.3-py3-none-any.whl.metadata (7.5 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.8793899Z Collecting pytest-cov==5.0.0 (from -r requirements-dev.txt (line 2))
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.9000393Z   Downloading pytest_cov-5.0.0-py3-none-any.whl.metadata (27 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.9376151Z Collecting flake8==7.1.1 (from -r requirements-dev.txt (line 3))
+test (py3.11)	Install dependencies	2026-12-02T06:44:08.9586830Z   Downloading flake8-7.1.1-py2.py3-none-any.whl.metadata (3.8 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.0286096Z Collecting black==24.10.0 (from -r requirements-dev.txt (line 4))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.0503270Z   Downloading black-24.10.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.0990210Z Collecting iniconfig (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.1003165Z   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.1276883Z Collecting packaging (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.1294165Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.1540108Z Collecting pluggy<2,>=1.5 (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.1553496Z   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6079742Z Collecting coverage>=5.2.1 (from coverage[toml]>=5.2.1->pytest-cov==5.0.0->-r requirements-dev.txt (line 2))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6277875Z   Downloading coverage-7.18.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6535259Z Collecting mccabe<0.8.0,>=0.7.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6548544Z   Using cached mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6790658Z Collecting pycodestyle<2.13.0,>=2.12.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.6989463Z   Downloading pycodestyle-2.12.1-py2.py3-none-any.whl.metadata (4.5 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.7253733Z Collecting pyflakes<3.3.0,>=3.2.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.7448272Z   Downloading pyflakes-3.2.0-py2.py3-none-any.whl.metadata (3.5 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.7740153Z Collecting click>=8.0.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.7753412Z   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.7986655Z Collecting mypy-extensions>=0.4.3 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8000327Z   Using cached mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8255656Z Collecting pathspec>=0.9.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8269157Z   Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8599794Z Collecting platformdirs>=2 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8613455Z   Using cached platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.8849974Z Downloading pytest-8.3.3-py3-none-any.whl (342 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.9308629Z Downloading pytest_cov-5.0.0-py3-none-any.whl (21 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.9528664Z Downloading flake8-7.1.1-py2.py3-none-any.whl (57 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:09.9775976Z Downloading black-24.10.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0212008Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 38.5 MB/s  0:00:00
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0226529Z Using cached mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0239886Z Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0438967Z Downloading pycodestyle-2.12.1-py2.py3-none-any.whl (31 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0653009Z Downloading pyflakes-3.2.0-py2.py3-none-any.whl (62 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0686479Z Using cached click-8.5.1-py3-none-any.whl (126 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0882932Z Downloading coverage-7.18.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (265 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0923420Z Using cached mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0936954Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0950764Z Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0964396Z Using cached platformdirs-4.14.9-py3-none-any.whl (94 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.0977683Z Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (py3.11)	Install dependencies	2026-12-02T06:44:10.1759775Z Installing collected packages: pyflakes, pycodestyle, pluggy, platformdirs, pathspec, packaging, mypy-extensions, mccabe, iniconfig, coverage, click, pytest, flake8, black, pytest-cov
+test (py3.11)	Install dependencies	2026-12-02T06:44:11.0070909Z 
+test (py3.11)	Install dependencies	2026-12-02T06:44:11.0084791Z Successfully installed black-24.10.0 click-8.5.1 coverage-7.18.0 flake8-7.1.1 iniconfig-2.3.1 mccabe-0.7.0 mypy-extensions-1.2.0 packaging-26.4 pathspec-1.1.1 platformdirs-4.14.9 pluggy-1.7.0 pycodestyle-2.12.1 pyflakes-3.2.0 pytest-8.3.3 pytest-cov-5.0.0
+test (py3.11)	Check formatting with Black	﻿2026-12-02T06:44:11.0858990Z ##[group]Run black --check --diff .
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0859365Z [36;1mblack --check --diff .[0m
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0895320Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0895610Z env:
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0895911Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0896378Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0896843Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0897241Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0897640Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0898202Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.0898574Z ##[endgroup]
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.5497906Z All done! ✨ 🍰 ✨
+test (py3.11)	Check formatting with Black	2026-12-02T06:44:11.5498322Z 3 files would be left unchanged.
+test (py3.11)	Lint with Flake8	﻿2026-12-02T06:44:11.5812577Z ##[group]Run flake8 .
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5812941Z [36;1mflake8 .[0m
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5848474Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5848788Z env:
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5849091Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5849564Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5850019Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5850424Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5850829Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5851227Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Lint with Flake8	2026-12-02T06:44:11.5851571Z ##[endgroup]
+test (py3.11)	Run tests with Pytest	﻿2026-12-02T06:44:11.9946180Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9946696Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9981935Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9982217Z env:
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9982512Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9982975Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9983435Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9983831Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9984223Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9984738Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:11.9985095Z ##[endgroup]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4796912Z ============================= test session starts ==============================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4797630Z platform linux -- Python 3.11.18, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4798258Z cachedir: .pytest_cache
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4798818Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4799410Z configfile: setup.cfg
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4799684Z testpaths: tests
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4799941Z plugins: cov-5.0.0, platformdirs-4.14.9
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4980471Z collecting ... collected 7 items
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4980769Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.4999620Z tests/test_calculator.py::test_add PASSED                                [ 14%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5009965Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5024441Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5036851Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5048182Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5059387Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5237323Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5237875Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5238188Z ---------- coverage: platform linux, python 3.11.18-final-0 ----------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5238772Z Name                Stmts   Miss  Cover   Missing
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5239114Z -------------------------------------------------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5239429Z app/__init__.py         0      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5239725Z app/calculator.py      13      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240013Z -------------------------------------------------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240309Z TOTAL                  13      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240489Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240495Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:44:12.5240658Z ============================== 7 passed in 0.05s ===============================
+test (py3.11)	Post Set up Python 3.11	﻿2026-12-02T06:44:12.5634614Z Post job cleanup.
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:12.6934801Z (node:2846) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:12.6935963Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:12.7163753Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --files-from manifest.txt --use-compress-program zstdmt
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:12.9884852Z (node:2846) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:13.7127648Z Sent 8534092 of 8534092 (100.0%), 11.1 MBs/sec
+test (py3.11)	Post Set up Python 3.11	2026-12-02T06:44:13.8893892Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.11.18-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.11)	Post Checkout repository	﻿2026-12-02T06:44:13.9069207Z Post job cleanup.
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:13.9975390Z [command]/usr/bin/git version
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0026039Z git version 2.56.1
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0066626Z Temporarily overriding HOME='/home/runner/work/_temp/0f6a2469-6fef-4adc-8426-8b2a7368641d' before making global git config changes
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0068067Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0071981Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0119942Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0159872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0499761Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0529448Z http.https://github.com/.extraheader
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0541860Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0594028Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0966478Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.11)	Post Checkout repository	2026-12-02T06:44:14.0980091Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.11)	Complete job	﻿2026-12-02T06:44:14.1451167Z Cleaning up orphan processes
+test (py3.11)	Complete job	2026-12-02T06:44:14.1816747Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (py3.10)	Set up job	﻿2026-12-02T06:43:57.8986759Z Current runner version: '2.338.2'
+test (py3.10)	Set up job	2026-12-02T06:43:57.9006374Z ##[group]Runner Image Provisioner
+test (py3.10)	Set up job	2026-12-02T06:43:57.9007016Z Hosted Compute Agent
+test (py3.10)	Set up job	2026-12-02T06:43:57.9007407Z Version: 20261111.635
+test (py3.10)	Set up job	2026-12-02T06:43:57.9007776Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.10)	Set up job	2026-12-02T06:43:57.9008258Z Build Date: 2026-11-11T01:49:01Z
+test (py3.10)	Set up job	2026-12-02T06:43:57.9008671Z Worker ID: {cd68a0d5-4ce0-4782-b246-4b43f0a1e359}
+test (py3.10)	Set up job	2026-12-02T06:43:57.9009141Z Region: centralus
+test (py3.10)	Set up job	2026-12-02T06:43:57.9009556Z Cloud: Azure
+test (py3.10)	Set up job	2026-12-02T06:43:57.9009875Z ##[endgroup]
+test (py3.10)	Set up job	2026-12-02T06:43:57.9011088Z ##[group]Operating System
+test (py3.10)	Set up job	2026-12-02T06:43:57.9011462Z Ubuntu
+test (py3.10)	Set up job	2026-12-02T06:43:57.9011813Z 26.04.1
+test (py3.10)	Set up job	2026-12-02T06:43:57.9012171Z LTS
+test (py3.10)	Set up job	2026-12-02T06:43:57.9012484Z ##[endgroup]
+test (py3.10)	Set up job	2026-12-02T06:43:57.9012850Z ##[group]Runner Image
+test (py3.10)	Set up job	2026-12-02T06:43:57.9013220Z Image: ubuntu-26.04
+test (py3.10)	Set up job	2026-12-02T06:43:57.9013551Z Version: 20261122.9.1
+test (py3.10)	Set up job	2026-12-02T06:43:57.9014254Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.10)	Set up job	2026-12-02T06:43:57.9015283Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+test (py3.10)	Set up job	2026-12-02T06:43:57.9015839Z ##[endgroup]
+test (py3.10)	Set up job	2026-12-02T06:43:57.9016560Z ##[group]GITHUB_TOKEN Permissions
+test (py3.10)	Set up job	2026-12-02T06:43:57.9017788Z Contents: read
+test (py3.10)	Set up job	2026-12-02T06:43:57.9018205Z Metadata: read
+test (py3.10)	Set up job	2026-12-02T06:43:57.9018558Z ##[endgroup]
+test (py3.10)	Set up job	2026-12-02T06:43:57.9019939Z Secret source: Actions
+test (py3.10)	Set up job	2026-12-02T06:43:57.9020559Z Cache mode: write
+test (py3.10)	Set up job	2026-12-02T06:43:57.9021182Z Prepare workflow directory
+test (py3.10)	Set up job	2026-12-02T06:43:57.9247545Z Prepare all required actions
+test (py3.10)	Set up job	2026-12-02T06:43:57.9291815Z Getting action download info
+test (py3.10)	Set up job	2026-12-02T06:43:58.2513724Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.10)	Set up job	2026-12-02T06:43:58.3275082Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.10)	Set up job	2026-12-02T06:43:58.4772339Z Complete job name: test (py3.10)
+test (py3.10)	Checkout repository	﻿2026-12-02T06:43:58.5238592Z ##[group]Run actions/checkout@v4
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5239030Z with:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5239365Z   repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5241835Z   token: ***
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5242070Z   ssh-strict: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5242306Z   ssh-user: git
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5242550Z   persist-credentials: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5242817Z   clean: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5243058Z   sparse-checkout-cone-mode: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5243357Z   fetch-depth: 1
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5243591Z   fetch-tags: false
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5243831Z   show-progress: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5244073Z   lfs: false
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5244298Z   submodules: false
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5244544Z   set-safe-directory: true
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5244819Z   allow-unsafe-pr-checkout: false
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.5245194Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7767532Z Syncing repository: jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7769738Z ##[group]Getting Git version info
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7771172Z Working directory is '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7772687Z [command]/usr/bin/git version
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7774550Z git version 2.56.1
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7787722Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7798147Z Temporarily overriding HOME='/home/runner/work/_temp/e78cad7c-c0af-4d7b-8548-a50c3daeae22' before making global git config changes
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7799660Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7801958Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7862635Z Deleting the contents of '/home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline'
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7864765Z ##[group]Initializing the repository
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7868579Z [command]/usr/bin/git init /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7965524Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7966186Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7966779Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7967271Z hint: call:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7967594Z hint:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7967933Z hint: 	git config --global init.defaultBranch <name>
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7968313Z hint:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7968669Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7969237Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7969686Z hint:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7969950Z hint: 	git branch -m <name>
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7970250Z hint:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7970660Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7978249Z Initialized empty Git repository in /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline/.git/
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.7987171Z [command]/usr/bin/git remote add origin https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8039320Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8039856Z ##[group]Disabling automatic garbage collection
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8042875Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8082040Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8082816Z ##[group]Setting up auth
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8088086Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8117318Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8523133Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8553203Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8775331Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.8806804Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.9025316Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.9059828Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.9060846Z ##[group]Fetching the repository
+test (py3.10)	Checkout repository	2026-12-02T06:43:58.9067134Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +044eb9f53124768c7275540b99f5286817f7adc0:refs/remotes/origin/main
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1629797Z From https://github.com/jaiakash1656/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1631107Z  * [new ref]         044eb9f53124768c7275540b99f5286817f7adc0 -> origin/main
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1632928Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1633683Z ##[group]Determining the checkout info
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1634598Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1638938Z [command]/usr/bin/git sparse-checkout disable
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1684515Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1709351Z ##[group]Checking out the ref
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1712608Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1771353Z Switched to a new branch 'main'
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1776052Z branch 'main' set up to track 'origin/main'.
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1779795Z ##[endgroup]
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1816465Z [command]/usr/bin/git log -1 --format=%H
+test (py3.10)	Checkout repository	2026-12-02T06:43:59.1836138Z 044eb9f53124768c7275540b99f5286817f7adc0
+test (py3.10)	Set up Python 3.10	﻿2026-12-02T06:43:59.2049926Z ##[group]Run actions/setup-python@v5
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2050302Z with:
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2050556Z   python-version: 3.10
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2051054Z   cache: pip
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2051346Z   cache-dependency-path: requirements-dev.txt
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2051710Z   check-latest: false
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2054069Z   token: ***
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2054333Z   update-environment: true
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2054638Z   allow-prereleases: false
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2054929Z   freethreaded: false
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2055207Z ##[endgroup]
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.2950039Z ##[group]Installed versions
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.3031293Z Version 3.10 was not found in the local cache
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.3147383Z (node:2191) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.3148311Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.9825560Z Version 3.10 is available for downloading
+test (py3.10)	Set up Python 3.10	2026-12-02T06:43:59.9826328Z Download from "https://github.com/actions/python-versions/releases/download/3.10.22-36876129702/python-3.10.22-linux-26.04-x64.tar.gz"
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:00.4490311Z Extract downloaded archive
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:00.4598087Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/cdfd7e6c-e9cb-4c0a-b606-1a4faf77da71 -f /home/runner/work/_temp/b42f460b-61be-4b1c-87ce-69453ec421a6
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.1483720Z Execute installation script
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.1613863Z Check if Python hostedtoolcache folder exist...
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.1614659Z Create Python 3.10.22 folder
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.1639926Z Copy Python binaries to hostedtoolcache folder
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.5232193Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:01.5325619Z Upgrading pip...
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.8248089Z Collecting pip
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.8808797Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.9576851Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 26.1 MB/s eta 0:00:00
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.9577423Z 
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.9914094Z Installing collected packages: pip
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.9914675Z Attempting uninstall: pip
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:02.9918523Z Found existing installation: pip 23.0.1
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.1019846Z Uninstalling pip-23.0.1:
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.1070230Z Successfully uninstalled pip-23.0.1
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.6742995Z Successfully installed pip-26.3
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.7276564Z Create complete file
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.7329737Z Successfully set up CPython (3.10.22)
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.7330453Z ##[endgroup]
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.7582024Z [command]/opt/hostedtoolcache/Python/3.10.22/x64/bin/pip cache dir
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.8455027Z /home/runner/.cache/pip
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:03.9927579Z Cache hit for: setup-python-Linux-x64-26.04-Ubuntu-python-3.10.22-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.0001464Z (node:2191) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.5058191Z Received 6905209 of 6905209 (100.0%), 18.9 MBs/sec
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.5058654Z Cache Size: ~7 MB (6905209 B)
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.5077487Z [command]/usr/bin/tar -xf /home/runner/work/_temp/cf16fd03-0df0-46ed-87b6-ca29df12cb08/cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --use-compress-program unzstd
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.5301940Z Cache restored successfully
+test (py3.10)	Set up Python 3.10	2026-12-02T06:44:04.5311416Z Cache restored from key: setup-python-Linux-x64-26.04-Ubuntu-python-3.10.22-pip-5c249095d1fe0a7599b74ac72fa7a17e73789c8cc7153eaaf44cc0510135daa1
+test (py3.10)	Install dependencies	﻿2026-12-02T06:44:04.5489674Z ##[group]Run python -m pip install --upgrade pip
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5489968Z [36;1mpython -m pip install --upgrade pip[0m
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5490360Z [36;1mpip install -r requirements-dev.txt[0m
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5523117Z shell: /usr/bin/bash -e {0}
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5523285Z env:
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5523454Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5523724Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5523977Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5524206Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5524432Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5524669Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.5524863Z ##[endgroup]
+test (py3.10)	Install dependencies	2026-12-02T06:44:04.7654464Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages (26.3)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.1591605Z Collecting pytest==8.3.3 (from -r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.2128698Z   Downloading pytest-8.3.3-py3-none-any.whl.metadata (7.5 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.2394921Z Collecting pytest-cov==5.0.0 (from -r requirements-dev.txt (line 2))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.2524997Z   Downloading pytest_cov-5.0.0-py3-none-any.whl.metadata (27 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.2974216Z Collecting flake8==7.1.1 (from -r requirements-dev.txt (line 3))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.3108899Z   Downloading flake8-7.1.1-py2.py3-none-any.whl.metadata (3.8 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.3562539Z Collecting black==24.10.0 (from -r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.3705293Z   Downloading black-24.10.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4057004Z Collecting iniconfig (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4066762Z   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4293269Z Collecting packaging (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4304089Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4506340Z Collecting pluggy<2,>=1.5 (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4518208Z   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4720604Z Collecting exceptiongroup>=1.0.0rc8 (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.4731659Z   Using cached exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.5029560Z Collecting tomli>=1 (from pytest==8.3.3->-r requirements-dev.txt (line 1))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.5041985Z   Using cached tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.8597953Z Collecting coverage>=5.2.1 (from coverage[toml]>=5.2.1->pytest-cov==5.0.0->-r requirements-dev.txt (line 2))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.8731076Z   Downloading coverage-7.16.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.2 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.8941886Z Collecting mccabe<0.8.0,>=0.7.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.8950954Z   Using cached mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9140941Z Collecting pycodestyle<2.13.0,>=2.12.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9267744Z   Downloading pycodestyle-2.12.1-py2.py3-none-any.whl.metadata (4.5 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9484710Z Collecting pyflakes<3.3.0,>=3.2.0 (from flake8==7.1.1->-r requirements-dev.txt (line 3))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9615726Z   Downloading pyflakes-3.2.0-py2.py3-none-any.whl.metadata (3.5 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9865678Z Collecting click>=8.0.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:05.9875151Z   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0062731Z Collecting mypy-extensions>=0.4.3 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0075377Z   Using cached mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0285519Z Collecting pathspec>=0.9.0 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0294962Z   Using cached pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0548876Z Collecting platformdirs>=2 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0558698Z   Using cached platformdirs-4.12.4-py3-none-any.whl.metadata (5.5 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0787369Z Collecting typing-extensions>=4.0.1 (from black==24.10.0->-r requirements-dev.txt (line 4))
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0796834Z   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.0977323Z Downloading pytest-8.3.3-py3-none-any.whl (342 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1287225Z Downloading pytest_cov-5.0.0-py3-none-any.whl (21 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1433167Z Downloading flake8-7.1.1-py2.py3-none-any.whl (57 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1611220Z Downloading black-24.10.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl (1.8 MB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1910830Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 57.3 MB/s  0:00:00
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1920867Z Using cached mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.1928533Z Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2056875Z Downloading pycodestyle-2.12.1-py2.py3-none-any.whl (31 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2199641Z Downloading pyflakes-3.2.0-py2.py3-none-any.whl (62 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2227157Z Using cached click-8.5.1-py3-none-any.whl (126 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2358595Z Downloading coverage-7.16.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (252 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2386342Z Using cached exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2393876Z Using cached mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2400920Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2408387Z Using cached pathspec-1.1.1-py3-none-any.whl (57 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2415879Z Using cached platformdirs-4.12.4-py3-none-any.whl (32 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2423083Z Using cached tomli-2.5.0-py3-none-any.whl (14 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2429995Z Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2437137Z Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.2899973Z Installing collected packages: typing-extensions, tomli, pyflakes, pycodestyle, pluggy, platformdirs, pathspec, packaging, mypy-extensions, mccabe, iniconfig, coverage, click, flake8, exceptiongroup, black, pytest, pytest-cov
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.8138360Z 
+test (py3.10)	Install dependencies	2026-12-02T06:44:06.8156448Z Successfully installed black-24.10.0 click-8.5.1 coverage-7.16.2 exceptiongroup-1.3.2 flake8-7.1.1 iniconfig-2.3.1 mccabe-0.7.0 mypy-extensions-1.2.0 packaging-26.4 pathspec-1.1.1 platformdirs-4.12.4 pluggy-1.7.0 pycodestyle-2.12.1 pyflakes-3.2.0 pytest-8.3.3 pytest-cov-5.0.0 tomli-2.5.0 typing-extensions-4.16.0
+test (py3.10)	Check formatting with Black	﻿2026-12-02T06:44:06.8962666Z ##[group]Run black --check --diff .
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8962902Z [36;1mblack --check --diff .[0m
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8992027Z shell: /usr/bin/bash -e {0}
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8992176Z env:
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8992336Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8992587Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8992833Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8993053Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8993280Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8993504Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:06.8993698Z ##[endgroup]
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:07.0454905Z All done! ✨ 🍰 ✨
+test (py3.10)	Check formatting with Black	2026-12-02T06:44:07.0455175Z 3 files would be left unchanged.
+test (py3.10)	Lint with Flake8	﻿2026-12-02T06:44:07.0663065Z ##[group]Run flake8 .
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0663253Z [36;1mflake8 .[0m
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0691905Z shell: /usr/bin/bash -e {0}
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0692192Z env:
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0692353Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0692605Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0692850Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0693072Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0693294Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0693520Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (py3.10)	Lint with Flake8	2026-12-02T06:44:07.0693710Z ##[endgroup]
+test (py3.10)	Run tests with Pytest	﻿2026-12-02T06:44:07.2020931Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2021237Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2050950Z shell: /usr/bin/bash -e {0}
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2051114Z env:
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2051279Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2051529Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2051789Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2052011Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2052230Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2052456Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.2052653Z ##[endgroup]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4041095Z ============================= test session starts ==============================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4041698Z platform linux -- Python 3.10.22, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.10.22/x64/bin/python
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4042219Z cachedir: .pytest_cache
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4042711Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4043248Z configfile: setup.cfg
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4043456Z testpaths: tests
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4043687Z plugins: cov-5.0.0, platformdirs-4.12.4
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4195101Z collecting ... collected 7 items
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4195480Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4208769Z tests/test_calculator.py::test_add PASSED                                [ 14%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4216007Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4227099Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4236088Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4244179Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4251183Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4386735Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4386962Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4387127Z ---------- coverage: platform linux, python 3.10.22-final-0 ----------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4387404Z Name                Stmts   Miss  Cover   Missing
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4387598Z -------------------------------------------------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4387775Z app/__init__.py         0      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4387940Z app/calculator.py      13      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388112Z -------------------------------------------------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388281Z TOTAL                  13      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388376Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388379Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:44:07.4388471Z ============================== 7 passed in 0.04s ===============================
+test (py3.10)	Post Set up Python 3.10	﻿2026-12-02T06:44:07.4699711Z Post job cleanup.
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:07.5530896Z (node:2352) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:07.5531491Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:07.5675249Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline --files-from manifest.txt --use-compress-program zstdmt
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:07.7461206Z (node:2352) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:08.5519337Z Sent 10502027 of 10502027 (100.0%), 12.3 MBs/sec
+test (py3.10)	Post Set up Python 3.10	2026-12-02T06:44:08.7204271Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.10.22-pip-8210dbef5986595dd170b31d63f7b162c9545c894aabae69da66023aefd644c8
+test (py3.10)	Post Checkout repository	﻿2026-12-02T06:44:08.7325906Z Post job cleanup.
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.7920346Z [command]/usr/bin/git version
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.7957611Z git version 2.56.1
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.7986321Z Temporarily overriding HOME='/home/runner/work/_temp/147d2f29-6aa3-4267-80d2-9269ce013840' before making global git config changes
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.7987097Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.7991560Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8032034Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8066011Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8328608Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8358908Z http.https://github.com/.extraheader
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8381574Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8400998Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8652908Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.10)	Post Checkout repository	2026-12-02T06:44:08.8683452Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.10)	Complete job	﻿2026-12-02T06:44:08.9033561Z Cleaning up orphan processes
+test (py3.10)	Complete job	2026-12-02T06:44:08.9292671Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+CI Gate	Set up job	﻿2026-12-02T06:44:19.1420941Z Current runner version: '2.338.2'
+CI Gate	Set up job	2026-12-02T06:44:19.1459859Z ##[group]Runner Image Provisioner
+CI Gate	Set up job	2026-12-02T06:44:19.1462208Z Hosted Compute Agent
+CI Gate	Set up job	2026-12-02T06:44:19.1463223Z Version: 20261111.635
+CI Gate	Set up job	2026-12-02T06:44:19.1464122Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+CI Gate	Set up job	2026-12-02T06:44:19.1465200Z Build Date: 2026-11-11T01:49:01Z
+CI Gate	Set up job	2026-12-02T06:44:19.1466210Z Worker ID: {dc0328bd-a3f8-4c74-9898-9eb89315b7af}
+CI Gate	Set up job	2026-12-02T06:44:19.1467239Z Region: centralus
+CI Gate	Set up job	2026-12-02T06:44:19.1468743Z Cloud: Azure
+CI Gate	Set up job	2026-12-02T06:44:19.1469582Z ##[endgroup]
+CI Gate	Set up job	2026-12-02T06:44:19.1471852Z ##[group]Operating System
+CI Gate	Set up job	2026-12-02T06:44:19.1472776Z Ubuntu
+CI Gate	Set up job	2026-12-02T06:44:19.1473449Z 26.04.1
+CI Gate	Set up job	2026-12-02T06:44:19.1474241Z LTS
+CI Gate	Set up job	2026-12-02T06:44:19.1474943Z ##[endgroup]
+CI Gate	Set up job	2026-12-02T06:44:19.1475697Z ##[group]Runner Image
+CI Gate	Set up job	2026-12-02T06:44:19.1476619Z Image: ubuntu-26.04
+CI Gate	Set up job	2026-12-02T06:44:19.1477400Z Version: 20261129.15.1
+CI Gate	Set up job	2026-12-02T06:44:19.1478954Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+CI Gate	Set up job	2026-12-02T06:44:19.1481454Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+CI Gate	Set up job	2026-12-02T06:44:19.1483413Z ##[endgroup]
+CI Gate	Set up job	2026-12-02T06:44:19.1484968Z ##[group]GITHUB_TOKEN Permissions
+CI Gate	Set up job	2026-12-02T06:44:19.1488321Z Contents: read
+CI Gate	Set up job	2026-12-02T06:44:19.1489128Z Metadata: read
+CI Gate	Set up job	2026-12-02T06:44:19.1489991Z ##[endgroup]
+CI Gate	Set up job	2026-12-02T06:44:19.1493277Z Secret source: Actions
+CI Gate	Set up job	2026-12-02T06:44:19.1494600Z Cache mode: write
+CI Gate	Set up job	2026-12-02T06:44:19.1495896Z Prepare workflow directory
+CI Gate	Set up job	2026-12-02T06:44:19.1863744Z Prepare all required actions
+CI Gate	Set up job	2026-12-02T06:44:19.2000484Z Complete job name: CI Gate
+CI Gate	Verify matrix test results	﻿2026-12-02T06:44:19.2994396Z ##[group]Run if [ "success" != "success" ]; then
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.2995363Z [36;1mif [ "success" != "success" ]; then[0m
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.2996117Z [36;1m  echo "Matrix tests failed (result: success)."[0m
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.2996947Z [36;1m  exit 1[0m
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.2997475Z [36;1mfi[0m
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.2998045Z [36;1mecho "All matrix tests passed."[0m
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.3435238Z shell: /usr/bin/bash -e {0}
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.3436214Z ##[endgroup]
+CI Gate	Verify matrix test results	2026-12-02T06:44:19.3629857Z All matrix tests passed.
+CI Gate	Complete job	﻿2026-12-02T06:44:19.3805669Z Cleaning up orphan processes
