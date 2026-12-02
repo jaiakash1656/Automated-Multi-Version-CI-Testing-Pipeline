@@ -1,0 +1,166 @@
+test (py3.12)	Run tests with Pytest	﻿2026-12-02T06:47:47.6637254Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6637654Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6667219Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6667444Z env:
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6667669Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6668021Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6668358Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6668671Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6668975Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6669274Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.6669534Z ##[endgroup]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9477695Z ============================= test session starts ==============================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9478289Z platform linux -- Python 3.12.16, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9479102Z cachedir: .pytest_cache
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9479543Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9480000Z configfile: setup.cfg
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9480189Z testpaths: tests
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9480383Z plugins: cov-5.0.0, platformdirs-4.14.9
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9695213Z collecting ... collected 7 items
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9695455Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9752919Z tests/test_calculator.py::test_add FAILED                                [ 14%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9761324Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9779939Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9790341Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9799776Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9808664Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9940389Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9940847Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9941041Z =================================== FAILURES ===================================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9941578Z ___________________________________ test_add ___________________________________
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9941916Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9942073Z     def test_add() -> None:
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9942479Z         """Verify addition with positive, negative, and zero inputs."""
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9942918Z >       assert add(2, 3) == 6
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9943116Z E       assert 5 == 6
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9943308Z E        +  where 5 = add(2, 3)
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9943732Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9943883Z tests/test_calculator.py:10: AssertionError
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9944141Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9944361Z ---------- coverage: platform linux, python 3.12.16-final-0 ----------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9944892Z Name                Stmts   Miss  Cover   Missing
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9945279Z -------------------------------------------------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9945657Z app/__init__.py         0      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9946015Z app/calculator.py      13      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9946378Z -------------------------------------------------
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9946749Z TOTAL                  13      0   100%
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9946961Z 
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9947184Z =========================== short test summary info ============================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9947753Z FAILED tests/test_calculator.py::test_add - assert 5 == 6
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9948186Z  +  where 5 = add(2, 3)
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:47.9948583Z ========================= 1 failed, 6 passed in 0.05s ==========================
+test (py3.12)	Run tests with Pytest	2026-12-02T06:47:48.0223904Z ##[error]Process completed with exit code 1.
+test (py3.11)	Run tests with Pytest	﻿2026-12-02T06:47:49.2568704Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2569119Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2598903Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2599122Z env:
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2599356Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2599721Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2600061Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2600366Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2600674Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2600979Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.2601246Z ##[endgroup]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5124200Z ============================= test session starts ==============================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5124786Z platform linux -- Python 3.11.18, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5125562Z cachedir: .pytest_cache
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5125996Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5126443Z configfile: setup.cfg
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5126633Z testpaths: tests
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5126830Z plugins: cov-5.0.0, platformdirs-4.14.9
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5271990Z collecting ... collected 7 items
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5272266Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5321597Z tests/test_calculator.py::test_add FAILED                                [ 14%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5329707Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5341683Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5351804Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5360938Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5369919Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5505227Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5505711Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5505907Z =================================== FAILURES ===================================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5506405Z ___________________________________ test_add ___________________________________
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5506728Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5506876Z     def test_add() -> None:
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5507288Z         """Verify addition with positive, negative, and zero inputs."""
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5507721Z >       assert add(2, 3) == 6
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5508028Z E       assert 5 == 6
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5508312Z E        +  where 5 = add(2, 3)
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5508522Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5508678Z tests/test_calculator.py:10: AssertionError
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5508925Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5509159Z ---------- coverage: platform linux, python 3.11.18-final-0 ----------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5509685Z Name                Stmts   Miss  Cover   Missing
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5510091Z -------------------------------------------------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5510466Z app/__init__.py         0      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5510820Z app/calculator.py      13      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5511177Z -------------------------------------------------
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5511536Z TOTAL                  13      0   100%
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5511753Z 
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5511947Z =========================== short test summary info ============================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5512496Z FAILED tests/test_calculator.py::test_add - assert 5 == 6
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5512872Z  +  where 5 = add(2, 3)
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5513235Z ========================= 1 failed, 6 passed in 0.04s ==========================
+test (py3.11)	Run tests with Pytest	2026-12-02T06:47:49.5781750Z ##[error]Process completed with exit code 1.
+test (py3.10)	Run tests with Pytest	﻿2026-12-02T06:47:52.0528490Z ##[group]Run pytest -v --cov=app --cov-report=term-missing
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0529015Z [36;1mpytest -v --cov=app --cov-report=term-missing[0m
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0550303Z shell: /usr/bin/bash -e {0}
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0550675Z env:
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0551108Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0551622Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0552152Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0552650Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0553071Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0553571Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.0553960Z ##[endgroup]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3195148Z ============================= test session starts ==============================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3196324Z platform linux -- Python 3.10.22, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.10.22/x64/bin/python
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3197180Z cachedir: .pytest_cache
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3197775Z rootdir: /home/runner/work/Automated-Multi-Version-CI-Testing-Pipeline/Automated-Multi-Version-CI-Testing-Pipeline
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3198489Z configfile: setup.cfg
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3198812Z testpaths: tests
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3199168Z plugins: cov-5.0.0, platformdirs-4.12.4
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3360852Z collecting ... collected 7 items
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3361141Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3417395Z tests/test_calculator.py::test_add FAILED                                [ 14%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3426633Z tests/test_calculator.py::test_divide PASSED                             [ 28%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3440362Z tests/test_calculator.py::test_divide_by_zero PASSED                     [ 42%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3451829Z tests/test_calculator.py::test_is_prime[1-False] PASSED                  [ 57%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3462433Z tests/test_calculator.py::test_is_prime[2-True] PASSED                   [ 71%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3472786Z tests/test_calculator.py::test_is_prime[9-False] PASSED                  [ 85%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3626318Z tests/test_calculator.py::test_is_prime[13-True] PASSED                  [100%]
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3626738Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3626982Z =================================== FAILURES ===================================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3627912Z ___________________________________ test_add ___________________________________
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3628217Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3628413Z     def test_add() -> None:
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3629074Z         """Verify addition with positive, negative, and zero inputs."""
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3629696Z >       assert add(2, 3) == 6
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3630134Z E       assert 5 == 6
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3630562Z E        +  where 5 = add(2, 3)
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3630764Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3630932Z tests/test_calculator.py:10: AssertionError
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3631250Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3631459Z ---------- coverage: platform linux, python 3.10.22-final-0 ----------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3631965Z Name                Stmts   Miss  Cover   Missing
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3632374Z -------------------------------------------------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3632757Z app/__init__.py         0      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3633121Z app/calculator.py      13      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3633552Z -------------------------------------------------
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3633919Z TOTAL                  13      0   100%
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3634146Z 
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3634405Z =========================== short test summary info ============================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3635090Z FAILED tests/test_calculator.py::test_add - assert 5 == 6
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3635800Z  +  where 5 = add(2, 3)
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3636480Z ========================= 1 failed, 6 passed in 0.05s ==========================
+test (py3.10)	Run tests with Pytest	2026-12-02T06:47:52.3919729Z ##[error]Process completed with exit code 1.
+CI Gate	Verify matrix test results	﻿2026-12-02T06:47:59.2238524Z ##[group]Run if [ "failure" != "success" ]; then
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2240163Z [36;1mif [ "failure" != "success" ]; then[0m
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2241689Z [36;1m  echo "Matrix tests failed (result: failure)."[0m
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2243163Z [36;1m  exit 1[0m
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2244255Z [36;1mfi[0m
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2245294Z [36;1mecho "All matrix tests passed."[0m
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2712568Z shell: /usr/bin/bash -e {0}
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2714042Z ##[endgroup]
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2933786Z Matrix tests failed (result: failure).
+CI Gate	Verify matrix test results	2026-12-02T06:47:59.2958452Z ##[error]Process completed with exit code 1.
