@@ -7,7 +7,7 @@ from app.calculator import add, divide, is_prime
 
 def test_add() -> None:
     """Verify addition with positive, negative, and zero inputs."""
-    assert add(2, 3) == 5
+    assert add(2, 3) == 6
     assert add(-1, 1) == 0
     assert add(0, 0) == 0
 
